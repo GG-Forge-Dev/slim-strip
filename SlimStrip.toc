@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: SlimStrip
+## Notes: One thin line with your gold, durability, free bag slots, FPS and latency.
+## Notes-esES: Una línea fina con tu oro, durabilidad, huecos libres, FPS y latencia.
+## Notes-esMX: Una línea fina con tu oro, durabilidad, huecos libres, FPS y latencia.
+## Notes-ptBR: Uma linha fina com seu ouro, durabilidade, espaços livres, FPS e latência.
+## Author: GG Forge
+## Version: 0.1.0
+## IconTexture: Interface\AddOns\SlimStrip\Media\Icon
+## X-Website: https://gg-forge.com
+## X-License: MIT
+## SavedVariables: SlimStripDB
+## AllowLoadGameType: camelot
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Locales.lua
+Brand.lua
+Base.lua
+Core.lua
